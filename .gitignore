@@ -1,0 +1,7 @@
+# 외부 라이브러리 · 자동 저장 · 새로 푼 결과
+External/
+*.asv
+*.autosave
+*_again*
+*_log.txt
+slprj/
