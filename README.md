@@ -3,7 +3,7 @@
 Minimum-energy trajectory optimization for a tiltrotor that climbs and accelerates at the same time during transition.
 The problem is discretized with Hermite–Simpson collocation and solved with CasADi + IPOPT in MATLAB.
 
-![Flight path and horizontal speed](docs/trajectory.png)
+![Flight path and horizontal speed](docs/flight_path_and_speed.png)
 
 ## Background
 
